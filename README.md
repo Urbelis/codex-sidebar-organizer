@@ -1,18 +1,31 @@
 # Codex Sidebar Organizer
 
-Turn a long Codex sidebar into sections you choose. Ask for a preview, review the suggested groups, and let Codex file future chats that clearly belong in them. You decide which chats to archive.
+Group loose Codex chats into sections you choose. Preview the changes first, then decide which groups Codex can maintain automatically. You approve each archive separately.
 
-For example, “Fix a flat tire” and “Adjust a bike saddle” can go in a Cycling section. An old chat that ends with an unanswered question stays open. For a finished chat, the organizer can show you an archive suggestion and the note it plans to keep.
+## Tell Codex to install it
 
-## Try it
+Paste this into a local Codex desktop chat.
 
-You need Python 3.11 or later and the Codex desktop app with tools to list chats, read conversations, and manage sidebar sections. The desktop workflow was tested on macOS. The Python helpers use the standard library.
+```text
+Clone https://github.com/Urbelis/codex-sidebar-organizer into a new folder.
+Run python3 install.py from that folder and read the installed SKILL.md.
+Show me how you would group my chats. Ask before moving or archiving anything.
+```
 
-To install through Codex, paste this request into a local chat.
+You need Git, Python 3.11 or later, and a Codex desktop app that can list chats, read conversations, and manage sidebar sections. The desktop workflow was tested on macOS. The Python helpers use the standard library.
 
-> Install the skill from https://github.com/Urbelis/codex-sidebar-organizer with its Python installer.
+## Before and after
 
-You can also install it from a terminal.
+![Before, five chats share one list. After, Fix CSV date parsing and Add CSV import tests sit under CSV importer. Plan a Kyoto weekend and Compare Kyoto rail passes sit under Kyoto trip. Choose a keyboard stays ungrouped.](assets/sidebar-before-after.png)
+
+These five chat titles are fictional. The organizer suggests section names from your own chats. In this example, the import bug and its tests belong together. The keyboard question has no related chat, so it stays where it is.
+
+Once you like the preview, you can give Codex a standing instruction.
+
+> Use those sections for clear matches. Group new chats daily at 9 a.m. my time. Show me archive suggestions and ask before archiving each chat.
+
+<details>
+<summary>Install from a terminal</summary>
 
 ```sh
 git clone https://github.com/Urbelis/codex-sidebar-organizer.git
@@ -20,13 +33,9 @@ cd codex-sidebar-organizer
 python3 install.py
 ```
 
-Open a new local chat in Codex and paste this request.
+Open a new local chat in Codex and ask it to use `$codex-sidebar-organizer` to preview your sidebar.
 
-> Use $codex-sidebar-organizer to preview groups for my sidebar. Suggest section names based on my chats and show me what would move.
-
-The first run is a preview. Once you like the groups, you can ask Codex to apply them and set a schedule.
-
-> Use those sections for clear matches. Group new chats daily at 9 a.m. my time. Show me archive suggestions and ask before archiving each chat.
+</details>
 
 ## Archive and recall
 
@@ -34,7 +43,7 @@ The default archive review looks at up to ten chats per run after thirty days of
 
 For each archive suggestion, you can read the reason and proposed note. If you approve that chat, the organizer saves the note and its original placement, then reads them back before archiving. To find the work later, ask in a local Codex chat.
 
-> Use $codex-sidebar-organizer to find my saved archive note about the bike repair.
+> Use $codex-sidebar-organizer to find my saved archive note about the CSV importer.
 
 The notes and placement history live in a private local directory. Codex reads the conversations through its usual desktop tools. The repository contains the skill, Python helpers, and tests. Your own section names, chat records, and notes are created on your machine.
 
