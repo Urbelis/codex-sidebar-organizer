@@ -7,7 +7,9 @@ from unittest.mock import patch
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BIN = ROOT / "bin"
+PLUGIN = ROOT / "plugins" / "codex-sidebar-organizer"
+SKILL = PLUGIN / "skills" / "codex-sidebar-organizer"
+BIN = SKILL / "bin"
 
 
 def private_environment(test, initialize=True):

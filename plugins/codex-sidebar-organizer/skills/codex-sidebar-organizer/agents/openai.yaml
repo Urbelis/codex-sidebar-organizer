@@ -1,0 +1,6 @@
+interface:
+  display_name: "Urbelis Sidebar Organizer"
+  short_description: "Group chats and keep notes"
+policy:
+  products:
+    - CODEX

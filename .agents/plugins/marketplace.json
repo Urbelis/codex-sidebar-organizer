@@ -1,0 +1,15 @@
+{
+  "name": "urbelis-plugins",
+  "interface": {
+    "displayName": "Urbelis Plugins"
+  },
+  "plugins": [
+    {
+      "name": "codex-sidebar-organizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-sidebar-organizer"
+      }
+    }
+  ]
+}

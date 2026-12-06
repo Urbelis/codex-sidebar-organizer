@@ -30,7 +30,7 @@ def checksum(path):
 def install(codex_home):
     if sys.version_info < (3, 11):
         raise ValueError("Install Python 3.11 or later.")
-    source = Path(__file__).resolve().parent
+    source = Path(__file__).resolve().parent / "plugins" / SLUG / "skills" / SLUG
     target = codex_home.expanduser().absolute() / "skills" / SLUG
     if target.is_symlink():
         raise ValueError("The destination is a symbolic link. Choose a Codex home with a regular skills directory.")

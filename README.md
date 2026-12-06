@@ -9,6 +9,17 @@ When Codex suggests archiving a finished chat, it shows you the exact note it wi
   <img src="assets/sidebar-diagram.webp" alt="Before grouping, five chats share one list. After grouping, two are in CSV importer, two are in Kyoto trip, and Choose a keyboard stays ungrouped.">
 </picture>
 
+## Install the plugin
+
+Add the project's GitHub marketplace and install the plugin with the Codex CLI.
+
+```sh
+codex plugin marketplace add Urbelis/codex-sidebar-organizer
+codex plugin add codex-sidebar-organizer@urbelis-plugins
+```
+
+In a new local Codex desktop chat, select **Urbelis Sidebar Organizer** and ask, “Show me how you would group my chats.” The first run gives you a preview. Choose a schedule if you want Codex to maintain those groups.
+
 ## Tell Codex to install it
 
 Paste this into a local Codex desktop chat.
@@ -46,7 +57,7 @@ Each suggestion includes the reason for archiving and a short note with details 
 
 > Use $codex-sidebar-organizer to find my saved archive note about the CSV importer.
 
-The organizer saves each approved note and the chat’s original sidebar location in a private directory on your computer. Codex reads the conversations through its usual desktop tools. The repository contains the skill, Python helpers, and tests.
+The organizer saves each approved note and the chat’s original sidebar location in a private directory on your computer. See the [privacy policy](PRIVACY.md) for what it stores and how to remove it.
 
 ## Tests
 

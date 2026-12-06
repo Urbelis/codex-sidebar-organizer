@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-sidebar-organizer",
+  "version": "1.0.0",
+  "description": "Group local Codex chats into sections you choose, review archive suggestions, and search the notes you keep.",
+  "author": {
+    "name": "Urbelis",
+    "url": "https://github.com/Urbelis"
+  },
+  "homepage": "https://github.com/Urbelis/codex-sidebar-organizer",
+  "repository": "https://github.com/Urbelis/codex-sidebar-organizer",
+  "license": "MIT",
+  "keywords": [
+    "sidebar",
+    "chats",
+    "archive",
+    "notes"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/codex-sidebar-organizer/SKILL.md",
+      "interface": {
+        "displayName": "Urbelis Sidebar Organizer",
+        "shortDescription": "Group chats and keep notes",
+        "longDescription": "Preview groups for your Codex sidebar. Apply selected moves or let clear future matches go into sections you approve. Review the proposed note before you approve an archive, then search your saved notes later. Requires the Codex desktop tools and local Python 3.11 or later.",
+        "developerName": "Urbelis",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/Urbelis/codex-sidebar-organizer",
+        "supportURL": "https://github.com/Urbelis/codex-sidebar-organizer/issues",
+        "defaultPrompt": [
+          "Show me a preview of groups for my sidebar.",
+          "Show my archive suggestions and the notes I would keep.",
+          "Find my saved note about a past chat."
+        ],
+        "brandColor": "#34332F",
+        "brandColorDark": "#F4F1E9",
+        "logo": "./assets/organizer.svg",
+        "composerIcon": "./assets/organizer.svg",
+        "privacyPolicyURL": "https://github.com/Urbelis/codex-sidebar-organizer/blob/main/PRIVACY.md"
+      }
+    }
+  }
+}
