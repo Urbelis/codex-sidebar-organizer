@@ -1,6 +1,8 @@
 # Codex Sidebar Organizer
 
-Group loose Codex chats into sections you choose. Preview the changes first, then decide which groups Codex can maintain automatically. You approve each archive separately.
+Preview how Codex would group your chats by topic. Choose the sections you want and turn on scheduled grouping. Codex then files new chats automatically when the topic is clear.
+
+When Codex suggests archiving a finished chat, it shows you the exact note it will save. You decide whether to archive that chat. If you approve, Codex saves and checks the note before archiving. You can search the note later to find what you decided.
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/sidebar-diagram-mobile.webp">
@@ -21,7 +23,7 @@ You need Git, Python 3.11 or later, and a Codex desktop app that can list chats,
 
 Once you like the preview, you can give Codex a standing instruction.
 
-> Use those sections for clear matches. Group new chats daily at 9 a.m. my time. Show me archive suggestions and ask before archiving each chat.
+> Group new chats that clearly fit those sections every day at 9 a.m. my time. When you suggest an archive, show me the note you plan to save and wait for my approval.
 
 <details>
 <summary>Install from a terminal</summary>
@@ -40,11 +42,11 @@ Open a new local chat in Codex and ask it to use `$codex-sidebar-organizer` to p
 
 The default archive review looks at up to ten chats per run after thirty days of inactivity. Codex reads the conversation to see whether the work finished. Pins, manually placed chats, project chats, and chats used by automations are protected.
 
-For each archive suggestion, you can read the reason and proposed note. If you approve that chat, the organizer saves the note and its original placement, then reads them back before archiving. To find the work later, ask in a local Codex chat.
+Each suggestion includes the reason for archiving and a short note with details worth keeping, such as a decision, a command, or a link to the finished work. If the chat or note changes before you approve, Codex shows you a fresh proposal. To find a saved note later, ask in a local Codex chat.
 
 > Use $codex-sidebar-organizer to find my saved archive note about the CSV importer.
 
-The notes and placement history live in a private local directory. Codex reads the conversations through its usual desktop tools. The repository contains the skill, Python helpers, and tests. Your own section names, chat records, and notes are created on your machine.
+The organizer saves each approved note and the chat’s original sidebar location in a private directory on your computer. Codex reads the conversations through its usual desktop tools. The repository contains the skill, Python helpers, and tests.
 
 ## Tests
 
