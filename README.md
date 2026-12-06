@@ -2,7 +2,10 @@
 
 Group loose Codex chats into sections you choose. Preview the changes first, then decide which groups Codex can maintain automatically. You approve each archive separately.
 
-![Before, five chats share one list. After, the CSV bug and its tests sit under CSV importer, the weekend plan and rail passes sit under Kyoto trip, and Choose a keyboard stays ungrouped.](assets/sidebar-before-after.png)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/sidebar-mobile.png">
+  <img src="assets/sidebar.png" alt="The Codex sidebar shows three chats in a flat list. An expanded Dog care section groups two chats about dog breeds.">
+</picture>
 
 ## Tell Codex to install it
 
