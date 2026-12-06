@@ -2,6 +2,8 @@
 
 Group loose Codex chats into sections you choose. Preview the changes first, then decide which groups Codex can maintain automatically. You approve each archive separately.
 
+![Before, five chats share one list. After, the CSV bug and its tests sit under CSV importer, the weekend plan and rail passes sit under Kyoto trip, and Choose a keyboard stays ungrouped.](assets/sidebar-before-after.png)
+
 ## Tell Codex to install it
 
 Paste this into a local Codex desktop chat.
@@ -13,12 +15,6 @@ Show me how you would group my chats. Ask before moving or archiving anything.
 ```
 
 You need Git, Python 3.11 or later, and a Codex desktop app that can list chats, read conversations, and manage sidebar sections. The desktop workflow was tested on macOS. The Python helpers use the standard library.
-
-## Before and after
-
-![Before, five chats share one list. After, Fix CSV date parsing and Add CSV import tests sit under CSV importer. Plan a Kyoto weekend and Compare Kyoto rail passes sit under Kyoto trip. Choose a keyboard stays ungrouped.](assets/sidebar-before-after.png)
-
-These five chat titles are fictional. The organizer suggests section names from your own chats. In this example, the import bug and its tests belong together. The keyboard question has no related chat, so it stays where it is.
 
 Once you like the preview, you can give Codex a standing instruction.
 
